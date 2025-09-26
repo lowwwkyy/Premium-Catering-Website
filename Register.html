@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="shortcut icon" href="./Asset/LogoNoText.jpg" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="Register.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap" rel="stylesheet">
+    <script src="./Registration.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar__container">
+            <a href="./html.html" id="navbar__logo">
+                CAteriNgz
+            </a>
+            <div class="navbar__toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="navbar__menu">
+                <li class="navbar__item">   
+                    <a href="/html.html" class="navbar__links">Home</a>
+                </li>
+                <li class="navbar__item">   
+                    <a href="/Product.html" class="navbar__links">Product</a>
+                </li>
+                <li class="navbar__item">   
+                    <a href="/Testimonial.html" class="navbar__links">Testimonial</a>
+                </li>
+                <li class="navbar__item">   
+                    <a href="/AboutUs.html" class="navbar__links">About Us</a>
+                </li>
+                <li class="navbar__btn">   
+                    <a href="/Register.html" class="button">Register</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="container">
+        <header>Registration Form</header>
+        <form action="#" class="form">
+            <div class="input-box">
+                <label>Full Name</label>
+                <input type="text" name="username" id="username" placeholder="Enter full name" required />
+            </div>
+
+            <div class="input-box">
+                <label>Home Address</label>
+                <input type="text" name="address" id="address" placeholder="Enter home address" required />
+            </div>
+
+            <div class="column">
+                <div class="input-box">
+                    <label>Email Address (@gmail.com)</label>
+                    <input type="text" name="email" id="email"placeholder="Enter email address" required />
+                </div>
+                <div class="input-box">
+                    <label>Birth Date</label>
+                    <input type="date" name="birth" id="birth" placeholder="Enter birth date" required />
+                </div>
+            </div>
+            <div class="gender-box">
+                <h3>Gender</h3>
+                <div class="gender-option">
+                    <div class="gender">
+                        <input type="radio" name="gender" id="male" />
+                        <label for="gender">Male</label>
+                    </div>
+                    <div class="gender">
+                        <input type="radio" name="gender" id="female" />
+                        <label for="gender">Female</label>
+                    </div>
+                    <div class="gender">
+                        <input type="radio" name="gender" id="other" />
+                        <label for="gender">Prefer not to say</label>
+                    </div>
+                    
+                </div>
+                <div class="privacy">
+                  <h3>Do you agree with our privacy term of service?</h3>
+                  <input type="checkbox" name="privacy" id="privacy">
+                  <label for="privacy">I agree</label>
+                </div>
+            </div>
+            <button type="button" onclick="validatedata()"><a>Submit</a></button>
+        </form>
+    </section>
+
+    <!-- footer -->
+    <footer>
+        <div class="footer__container">
+            <div class="social__media">
+                <div class="social__media--wrap">
+                    <div class="footer__logo">
+                        <a href="./html.html" id="footer__logo">CAteriNgz</i></a>
+    
+                    </div>
+                    <p class="website__right">CAteriNgz 2024. All rights reserved</p>
+                    <div class="social__icons">
+                        <a href="https://www.facebook.com/" class="social__icon--link" target="_blank">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://www.instagram.com/okkysr?igsh=MTBmdW4wNWU4OGxicw==" class="social__icon--link" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://x.com/" class="social__icon--link" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/okkysudibyorades" class="social__icon--link" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://www.youtube.com/" class="social__icon--link" target="_blank">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js.js"></script>
+</body>
+</html>
